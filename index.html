@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumbung Beku — Simpan Rasa, Simpan Kebaikan</title>
+  <meta name="description" content="Toko frozen food lengkap: daging, ayam, seafood, sayur, camilan. Alamat: Jl. apel no 36.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">❄</div>
+        <div>
+          <h1 class="title">Lumbung Beku</h1>
+          <p class="subtitle">Simpan Rasa, Simpan Kebaikan</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#produk">Produk</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#feedback">Kritik & Saran</a>
+        <a href="#kontak">Kontak</a>
+        <button id="openCart" class="btn cart">Keranjang (<span id="cartCount">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO + SLIDER -->
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Frozen Food Lengkap, Praktis, & Lezat</h2>
+        <p>Kami menghadirkan pilihan produk beku berkualitas—siap masak, hemat waktu, rasa tetap mantap.</p>
+        <div class="hero-cta">
+          <a href="#produk" class="btn primary">Lihat Produk</a>
+          <button id="openCart2" class="btn">Lihat Keranjang</button>
+        </div>
+      </div>
+      <div class="slider" id="slider" aria-label="Produk terlaris">
+        <button class="nav prev" aria-label="Slide sebelumnya">‹</button>
+        <div class="slides" id="slides">
+          <!-- Slides injected by JS -->
+        </div>
+        <button class="nav next" aria-label="Slide berikutnya">›</button>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- PRODUK GRID -->
+    <section id="produk" class="section">
+      <h3 class="section-title">Produk Terlaris</h3>
+      <div class="grid" id="productGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section id="testimoni" class="section alt">
+      <h3 class="section-title">Testimoni Pelanggan</h3>
+      <div id="testimonialList" class="testimonials">
+        <!-- Testimonials injected by JS -->
+      </div>
+      <div class="card form-card">
+        <h4>Tulis Testimoni Anda</h4>
+        <form id="testimonialForm" class="form">
+          <div class="row">
+            <label for="tName">Nama</label>
+            <input id="tName" type="text" placeholder="Nama Anda" required>
+          </div>
+          <div class="row">
+            <label for="tMsg">Pesan</label>
+            <textarea id="tMsg" rows="3" placeholder="Ceritakan pengalaman Anda" required></textarea>
+          </div>
+          <button class="btn primary" type="submit">Kirim Testimoni</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FEEDBACK -->
+    <section id="feedback" class="section">
+      <h3 class="section-title">Kritik & Saran</h3>
+      <div class="card form-card">
+        <form id="feedbackForm" class="form">
+          <div class="row">
+            <label for="fName">Nama</label>
+            <input id="fName" type="text" placeholder="Nama (opsional)">
+          </div>
+          <div class="row">
+            <label for="fMessage">Pesan</label>
+            <textarea id="fMessage" rows="4" placeholder="Tulis kritik & saran Anda..." required></textarea>
+          </div>
+          <button class="btn" type="submit">Kirim</button>
+          <p class="muted" id="feedbackStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- KONTAK / ALAMAT -->
+    <section id="kontak" class="section alt">
+      <h3 class="section-title">Kontak & Alamat</h3>
+      <div class="contact">
+        <div class="contact-block">
+          <h4>Alamat Toko</h4>
+          <p>Jl. apel no 36</p>
+          <p>Jam buka: 08.00 – 21.00 WIB</p>
+        </div>
+        <div class="contact-block">
+          <h4>Hubungi Kami</h4>
+          <p>WhatsApp: 08xx-xxxx-xxxx</p>
+          <p>Email: halo@lumbungbeku.id</p>
+        </div>
+        <div class="contact-map">
+          <img src="assets/map.svg" alt="Peta sekitar Jl. apel no 36" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CART DRAWER -->
+  <aside id="cart" class="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h4>Keranjang Belanja</h4>
+      <button id="closeCart" class="close">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <span id="cartTotal">Rp0</span></div>
+      <button id="checkoutBtn" class="btn primary">Checkout</button>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div>Lumbung Beku • <span class="muted">Simpan Rasa, Simpan Kebaikan</span></div>
+    <div class="muted">© 2025 — Jl. apel no 36</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
